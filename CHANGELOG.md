@@ -2,6 +2,17 @@
 
 All notable changes to the KaraDesk React Native package are documented here. This project follows [Semantic Versioning](https://semver.org).
 
+## 1.4.0
+
+- Integration cards are fully interactive, can open a page inside the messenger, and cards your team sends in a conversation now appear in the conversation.
+- Requires KaraDesk iOS SDK 1.4.0 and Android SDK 1.4.0, which `pod install` and Gradle pick up automatically.
+
+## 1.3.0
+
+- Integration cards on the home screen. When a workspace adds an integration card in Settings → Messenger, like its Statuspage status, the messenger's home screen shows a live summary, and tapping it opens the full details in the messenger.
+- Flows can turn off typing. When a flow step asks people to choose from buttons or a dropdown and has typing turned off, the message box is replaced with "Choose an option above to continue" until they choose.
+- Requires KaraDesk iOS SDK 1.3.0 and Android SDK 1.3.0, which `pod install` and Gradle pick up automatically.
+
 ## 1.2.0
 
 - Track what people do in your app with `KaraDesk.trackEvent(name, metadata)`, for example `KaraDesk.trackEvent('Placed order', { total: 49.99, items: [{ sku: 'A-100', quantity: 2 }] })`. Metadata can hold text, numbers, booleans, null, dates, arrays and objects. The native iOS and Android SDKs save events on the device and send them in batches, including events tracked offline once the connection comes back.
